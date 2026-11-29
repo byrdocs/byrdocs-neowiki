@@ -1,0 +1,407 @@
+---
+时间: 2026-2027学年第一学期
+科目: 计算导论与程序设计
+阶段: 期中
+类型: 本科
+学院:
+- 国际学院
+---
+
+## 一、选择题（每题 2 分，共 20 分）
+
+1. Which of the following statements about programming languages is **correct**? <Slot />
+
+<Choices>
+    <Option>Machine language is not the only language that computers can run directly, and it has poor portability (移植).</Option>
+    <Option>Most instructions of symbolic language correspond one-to-one with those of machine language. Therefore, it can also be run directly by computers and has poor portability.</Option>
+    <Option>For fourth-generation languages (4GLs), users usually only need to specify functional requirements instead of describing algorithmic steps in detail.</Option>
+    <Option>Compared with low-level languages such as machine language and symbolic language, high-level languages are easier to learn, understand and debug. Therefore, the same algorithm written in a high-level language always runs more efficiently than that written in a low-level language.</Option>
+</Choices>
+
+2. How many of the following expressions are incorrect? <Slot />
+
+   (1) `#define PI 3.14;` `// Define the constant PI with a value of 3.14`
+
+   (2) `if ( ch = '\n')` `// Judge whether the character variable ch stores a newline character`
+
+   (3) `fun(double);` `// Declare that fun is a function with no return value`
+
+   (4) `if (|num| < 1e-6)` `// Judge whether the absolute value of num is less than 10 to the power of -6`
+
+<Choices>
+    <Option>1</Option>
+    <Option>2</Option>
+    <Option>3</Option>
+    <Option>4</Option>
+</Choices>
+
+3. How many of the following numbers can correctly represent the nonary integer (9 进制) $(61)_9$? <Slot />
+
+   $(110111)_2 \qquad (76)_7 \qquad (3\mathrm{C})_{14} \qquad (37)_{16}$
+
+<Choices>
+    <Option>1</Option>
+    <Option>2</Option>
+    <Option>3</Option>
+    <Option>4</Option>
+</Choices>
+
+4. Given the integer variable `x = 0`, which of the following expressions can be evaluated normally and result in **false**? <Slot />
+
+<Choices>
+    <Option>`10 / x > 2 && x != 0`</Option>
+    <Option>`x != 0 || 10 / x > 2`</Option>
+    <Option>`x == 0 || 10 / x > 2`</Option>
+    <Option>`x != 0 && 10 / x > 2`</Option>
+</Choices>
+
+5. Which of the following statements about algorithms is **incorrect**? <Slot />
+
+<Choices>
+    <Option>Natural languages cannot be used to describe algorithms, because their ambiguity cannot guarantee the definiteness of algorithms.</Option>
+    <Option>An algorithm may have no input.</Option>
+    <Option>A computer algorithm is independent of a specific programming language, yet its operation steps must be within the capability of computers.</Option>
+    <Option>The flow structure of an algorithm does not necessarily have a single entry and a single exit.</Option>
+</Choices>
+
+6. Assume each byte corresponds to one memory address. If memory addresses are represented by 4 hexadecimal digits, what is the maximum capacity of this memory in bytes? <Slot />
+
+<Choices>
+    <Option>64</Option>
+    <Option>64K</Option>
+    <Option>64M</Option>
+    <Option>64G</Option>
+</Choices>
+
+7. Which of the following statements about standard C language functions is correct? <Slot />
+
+<Choices>
+    <Option>When a function is called, the types of actual arguments and formal parameters must be consistent.</Option>
+    <Option>According to the properties of the stack area, the activation record of a function called earlier is always pushed onto the stack before that of a later-called function and popped later.</Option>
+    <Option>No function definitions are allowed inside a function, but multiple function declarations can be made.</Option>
+    <Option>In C, changes to the formal parameter can directly modify the actual argument.</Option>
+</Choices>
+
+8. For integer variables `a`, `b`, `c`, which expression correctly judges that **exactly one** of the variables is equal to zero? <Slot />
+
+<Choices>
+    <Option>`a==0 && b==0 && c==0`</Option>
+    <Option>`a==0 || b==0 || c==0`</Option>
+    <Option>`(a+b+c) == 2`</Option>
+    <Option>`(!a+!b+!c) == 1`</Option>
+</Choices>
+
+9. The integer variables are initialized as `x = 1`, `y = 2`. After executing the following C code, what is the value of variable `y`? <Slot />
+
+   ```c
+   switch (x = y) {
+       case 1:
+           y += 2;
+       case 2:
+           y *= 3;
+       case 3:
+           y += 4; break;
+       default:
+           y = 0;
+   }
+   ```
+
+<Choices>
+    <Option>0</Option>
+    <Option>6</Option>
+    <Option>10</Option>
+    <Option>16</Option>
+</Choices>
+
+10. How many of the following statements are **incorrect**? <Slot />
+
+    (1) The five basic components of a von Neumann machine include input devices, output devices, memory, external storage and CPU.
+
+    (2) It is not a good way to use `break` statements in loops, so we should reduce their use.
+
+    (3) Following the principles of subprogram design, a single function should implement as many functions as possible.
+
+    (4) As long as the solution space of a problem is finite, the brute-force (暴力穷举) algorithm can be used to solve the problem.
+
+<Choices>
+    <Option>1</Option>
+    <Option>2</Option>
+    <Option>3</Option>
+    <Option>4</Option>
+</Choices>
+
+## 二、函数题
+
+### 6-1 整数重组二（100 分）
+
+给定一个整数 $n$（$n > 0$）以及两个整数 $a$ 和 $b$（$a$ 和 $b$ 都大于 0 且位数均为 $2n$），现请你写一个函数，该函数的功能为用 $a$ 的后 $n$ 位作为新数的前 $n$ 位，用 $b$ 的前 $n$ 位作为新数的后 $n$ 位组成一个新数。
+
+**输入格式：**
+
+只有一行，为三个用空格分隔的整数，依次代表 $n$、$a$ 和 $b$。测试用例保证合法且所有整数（包括组成的新数）均可用 `int` 存储。
+
+**输出格式：**
+
+也只有一行，为重组后的数字。
+
+**函数接口定义：**
+
+```c
+int integerConcatenation(int a , int b , int n);
+```
+
+其中 `a`、`b` 和 `n` 都是用户传入的参数。这三个参数含义与题面对应；函数的返回值为重组后的新数。
+
+**裁判测试程序样例：**
+
+```c
+#include<stdio.h>
+
+int integerConcatenation(int a , int b , int n);
+
+int main()
+{
+    int n , a , b;
+
+    scanf("%d%d%d", &n , &a , &b);
+    printf("%d\n" , integerConcatenation(a , b , n));
+
+    return 0;
+}
+
+/* 请在这里填写答案 */
+```
+
+**输入样例一：**
+
+```text
+2 1234 9876
+```
+
+**输出样例一：**
+
+```text
+3498
+```
+
+**输入样例二：**
+
+```text
+2 1203 9876
+```
+
+**输出样例二：**
+
+```text
+398
+```
+
+代码长度限制：16KB | 时间限制：400ms | 内存限制：64MB
+
+### 6-2 分数加法（100 分）
+
+请设计一个函数，实现简单的分数加法。
+
+**输入：**
+
+只有一行，为 4 个用空格分隔的正整数，依次代表分数 A 的分子、分母、分数 B 的分子、分母。测试用例保证：1、合法；2、输入的 4 个整数及两个分母的最小公倍数均可以用 `long long` 存储；3、输入的两个分数为最简分数且小于 1。
+
+**输出：**
+
+也只有一行，为分数 A 加分数 B 的结果。输出结果为最简分数，格式为 `分子/分母`（见输出样例）。如果分子大于等于分母仍按此格式输出。
+
+**函数接口定义：**
+
+```c
+void fractionAddition(long long numeratorA , long long denominatorA , long long numeratorB , long long denominatorB);
+```
+
+其中 `numeratorA`、`denominatorA`、`numeratorB` 和 `denominatorB` 都是用户传入的参数，依次代表分数 A 的分子、分母、分数 B 的分子、分母。函数没有返回值，但须输出结果。
+
+**裁判测试程序样例：**
+
+```c
+#include<stdio.h>
+
+void fractionAddition(long long numeratorA , long long denominatorA , long long numeratorB , long long denominatorB);
+
+int main()
+{
+    long long numeratorA , denominatorA , numeratorB , denominatorB;
+
+    scanf("%lld%lld%lld%lld" , &numeratorA , &denominatorA , &numeratorB , &denominatorB);
+    fractionAddition(numeratorA , denominatorA , numeratorB , denominatorB);
+
+    return 0 ;
+}
+
+/* 请在这里填写答案 */
+```
+
+**输入样例：**
+
+```text
+1 4 1 6
+```
+
+**输出样例：**
+
+```text
+5/12
+```
+
+代码长度限制：16KB | 时间限制：400ms | 内存限制：64MB
+
+## 三、编程题
+
+### 7-1 李白买酒（100 分）
+
+李白是中国唐代浪漫主义诗人，字太白，号青莲居士，后世称诗仙。他除了擅长吟诗之外，喝酒是他最大的嗜好。在我国民间流传着一首李白买酒的打油诗：
+
+> 李白街上走，提壶去买酒。遇店加一倍，见花喝一斗。三遇店和花，喝光壶中酒。借问此壶中，原有多少酒。
+
+正确答案是 $\frac{7}{8}$ 斗。题目的意思是李白提着酒壶上街，壶里原本就有酒。他每遇到一个酒店，就把壶里的酒翻一倍。每看到一次花，就喝掉 1 斗酒。这样一共遇到 3 次店和 3 次花（每次都是先遇店再遇花），最后壶里的酒正好喝光。
+
+依据此规则，我们给出最后壶里所剩的酒的数量和李白遇到店和花（每次都是先遇店再遇花，且遇到店一定遇到花）的次数，请你写一段程序来计算最初壶里有多少酒。
+
+**输入格式：**
+
+只有一行，为两个用空格分隔的整数，依次代表最后壶里所剩的酒的数量和李白遇到店和花的次数。测试用例保证输入的整数及求得的解（也是整数）均大于 0 且小于 $10^8$。
+
+**输出格式：**
+
+也只有一行，为最初壶里酒的数量（测试用例保证该数为整数）。无论输入还是输出，酒的数量单位都是斗。
+
+**输入样例：**
+
+```text
+9 3
+```
+
+**输出样例：**
+
+```text
+2
+```
+
+代码长度限制：16KB | 时间限制：400ms | 内存限制：64MB | 栈限制：8192KB
+
+### 7-2 数字长度之和（100 分）
+
+现有若干行整数，请你写一段程序分别计算每一行中所有整数长度之和。
+
+**输入格式：**
+
+第一行为一个整数 $n$（$0 < n \le 10$），代表测试用例行数。后边是 $n$ 行，每行为若干个用空格分隔的整数（这些整数均大于等于 0 且可以用 `int` 存储）。这些整数的最后是 `-1`，表示此行结束。测试用例保证合法。
+
+**输出格式：**
+
+为 $n$ 行，每行一个整数，对应于输入的每一行中所有整数长度之和（不包括 `-1`）。
+
+**输入样例：**
+
+```text
+2
+37 54 18 92 39 40057181 8 84 75 15 33 83 85 8551151 81 33 89 -1
+17 19 60 77 2 68510387 38 63 92 15232343 91 94 11 -1
+```
+
+**输出样例：**
+
+```text
+44
+37
+```
+
+代码长度限制：16KB | 时间限制：400ms | 内存限制：64MB | 栈限制：8192KB
+
+### 7-3 复杂的密码锁（100 分）
+
+小明在玩密室逃脱游戏，游戏过程中需要打开一个密码锁。该密码锁有 3 个转轮，每个转轮上都有 10 个数字，即（$0 \sim 9$）。
+
+与这个密码锁配套的，还有一个目标密码和两张牌，每张牌上有一个数字依次为 $k$ 和 $N$。开这个密码锁比较复杂。规则如下：
+
+假设密码锁三个转轮初始的数字依次为 $(x, y, z)$，则我们需要将密码锁上的数字变换到 $(y, z, (y + k) \bmod 10)$，即原来中间转轮的数字 $y$ 移到最左侧；原来最右侧转轮的数字 $z$ 移到中间；新的最右侧数字为 $y + k$ 除以 10 的余数。依据此变换规则依次变换 $N$ 次，如果密码锁最后的状态与目标密码一致，则可以打开该密码锁，否则不行。
+
+现在，给定 $k$、$N$ 和目标密码，请找出所有能够开锁的初始状态。
+
+**输入格式：**
+
+只有一行为用空格分隔的 5 个整数，依次代表 $k$、$N$ 和目标密码。测试用例保证合法且输入的 5 个数均大于等于 0 且小于 10。
+
+**输出格式：**
+
+输出若干行，每行包含三个用空格分隔的整数 `a b c`，表示一个能够开锁的初始状态。输出须按字典序从小到大排列（即 $a$ 优先，$a$ 相同则比 $b$，$b$ 相同则比 $c$）。测试数据保证有解。
+
+**输入样例：**
+
+```text
+7 5 3 4 0
+```
+
+**输出样例：**
+
+```text
+0 9 0
+1 9 0
+2 9 0
+3 9 0
+4 9 0
+5 9 0
+6 9 0
+7 9 0
+8 9 0
+9 9 0
+```
+
+代码长度限制：16KB | 时间限制：400ms | 内存限制：64MB | 栈限制：8192KB
+
+## 四、主观题
+
+### 8-1（10 分）
+
+The three elements of a data type are memory size, value range, and permissible operations.
+
+Explain why a data type must be specified when defining a variable in C language based on these three elements.
+
+### 8-2 add char problem（10 分）
+
+Given the variable definitions `char a, b;` and the function prototype `void fun(char);`. When the function call `fun(a+b)` is executed, does type conversion occur? If not, explain the reason. If yes, describe the conversions that take place. What potential problem may exist in this call?
+
+### 8-3 Stack（10 分）
+
+What is the data access characteristic of the **Stack** area? Why does this feature facilitate nested function calls in C language?
+
+Suppose there are four functions $a$, $b$, $c$, $d$ in one program. Function $a$ calls $b$ and $c$ in sequence, and function $b$ calls $d$. The function call relationship is written as: $a \to bc$, $b \to d$.
+
+Suppose another program has six functions $a$, $b$, $c$, $d$, $e$, $f$, and each function is called exactly once. The calling sequence is `abfced`, and the return sequence is `fcbdea`. Write the function call relationship in the same format.
+
+### 8-4 算法设计题（50 分）
+
+Given two positive integers $m$ and $n$, output all palindromic primes in the interval $[m, n]$, one per line in ascending order. The test cases guarantee valid input and at least one palindromic prime (回文 + 质数).
+
+> 注：原始记录中本题题干开头不完整且缺失原题截图，以上区间输入部分依据整理版与样例补全。
+
+**Sample Input:**
+
+```text
+100 200
+```
+
+**Sample Output:**
+
+```text
+101
+131
+151
+181
+191
+```
+
+**Questions:**
+
+1. Design a function `isPalindrome` to judge whether a positive integer is a palindrome number. Give its function prototype and explain the meaning of its parameter and return value.
+2. Design a function `isPrime` to judge whether a positive integer is a prime number. Give its function prototype and explain the meaning of its parameter and return value.
+3. Describe the algorithm implementation of `isPalindrome` in pseudocode or C code.
+4. Describe the algorithm implementation of `isPrime` in pseudocode or C code.
+5. Describe the algorithm implementation of the `main` function in pseudocode or C code. The `main` function must call the subfunctions designed above.
