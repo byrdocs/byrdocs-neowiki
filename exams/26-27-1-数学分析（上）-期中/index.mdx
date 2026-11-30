@@ -7,6 +7,7 @@
 - 计算机学院（国家示范性软件学院）
 - 人工智能学院
 - 未来学院
+答案完成度: 残缺
 ---
 
 ## 一、填空题
@@ -25,35 +26,93 @@
 ## 二、选择题
 
 1. 已知 $0 < x_1 < 1$，$x_{n+1} = 1 - \sqrt{1 - x_n}$，求 $\lim_{n \to \infty} \dfrac{x_{n+1}}{x_n} =$ <Slot />。
+
+<Choices>
+- $0$
++ $\dfrac{1}{2}$
+- $1$
+- $2$
+</Choices>
+
 2. 若 $\mathrm{e}^x - (ax^2 + bx + 1)$ 是 $x^2$ 的高阶无穷小，求 $a$、$b$。<Slot />
+
+<Choices>
++ $\dfrac{1}{2}, 1$
+- $1, \dfrac{1}{2}$
+- $1, 1$
+- $2, 1$
+</Choices>
+
 3. 已知 $f(x) = \lim_{n \to +\infty} \dfrac{x^3 \mathrm{e}^{nx} - x}{\mathrm{e}^{nx} - \sin x}$，则 $x = 0$ 是 <Slot /> 间断点。（可多选）
 
 <Choices multiple>
-- 第一类
++ 第一类
 - 第二类
 - 可去
-- 跳跃
++ 跳跃
 </Choices>
 
-4. 已知气泡半径从 3mm 增加到 3.02mm，求其表面积变化量。<Slot />
-5. 已知 $f(x) = (\mathrm{e}^x - 1)(\mathrm{e}^{2x} - 2)\cdots(\mathrm{e}^{100x} - 100)$，则 $f'(0) =$ <Slot />。
-6. 已知 $y = x^2 \sin 2x$，则 $\left.y^{(21)}\right|_{x = 0} =$ <Slot />。
-7. 在 $[0, 2\pi]$ 上，何时函数 $f(x) = \sin x$ 的切线在曲线上方？<Slot />
-8. 已知分段函数 $f(x) = \begin{cases} x\mathrm{e}^{-x}, & x \ge 0 \\ -x\mathrm{e}^{-x}, & x < 0 \end{cases}$，问 $f(x)$ 的可导范围。<Slot />
+4. 已知分段函数 $f(x) = \begin{cases} x\mathrm{e}^{-x}, & x \ge 0 \\ -x\mathrm{e}^{-x}, & x < 0 \end{cases}$，问 $f(x)$ 的可导范围。<Slot />
 
 <Choices>
 - $(-\infty, +\infty)$
 - $(-\infty, 0)$
 - $(0, +\infty)$
-- $(-\infty, 0) \cup (0, +\infty)$
++ $(-\infty, 0) \cup (0, +\infty)$
 </Choices>
 
-9. （题目缺失）
-10. 已知 $f^{(7)}(x)$ 在 $U(a)$ 连续，$a + h \in \mathring{U}(a)$，有 $f(a + h) = f(a) + hf'(a) + \dots + \dfrac{f^{(5)}(a)}{5!}h^5 + \dfrac{h^6}{6!}f^{(6)}(a + \theta h)$（$0 < \theta < 1$），$f^{(7)}(a) \ne 0$，求 $\lim_{h \to 0} \theta =$ <Slot />。
+5. 下图绘制了曲线 $f(x)$、$f'(x)$、$f''(x)$ 的图形，辨别它们分别对应图中的哪条曲线。<Slot />
+
+<Figure src="题图5.svg" />
+
+<Choices>
+- $f(x) \leftrightarrow a,\, f'(x) \leftrightarrow b,\, f''(x) \leftrightarrow c$
+- $f(x) \leftrightarrow b,\, f'(x) \leftrightarrow c,\, f''(x) \leftrightarrow a$
++ $f(x) \leftrightarrow c,\, f'(x) \leftrightarrow b,\, f''(x) \leftrightarrow a$
+- $f(x) \leftrightarrow c,\, f'(x) \leftrightarrow a,\, f''(x) \leftrightarrow b$
+</Choices>
+
+6. 以下哪些范围内曲线 $y = \sin x$ ($x \in (0, 2\pi)$) 的切线恒在该曲线的上方？<Slot />（注：原题存在争议，修订为更准确的表述）
+
+<Choices>
+- $(\dfrac{\pi}{2}, \pi)$
+- $(\pi, 2\pi)$
++ $(0, \dfrac{\pi}{2})$
+- $(\dfrac{\pi}{2}, \dfrac{3\pi}{2})$
+</Choices>
+
+7. 设函数 $f(x) = (\mathrm{e}^x - 1)(\mathrm{e}^{2x} - 2)\cdots(\mathrm{e}^{100x} - 100)$，则 $f'(0) =$ <Slot />。
+
+<Choices>
++ $-99!$
+- $99!$
+- $-100!$
+- $100!$
+</Choices>
+
+8. 设 $y = x^2 \sin 2x$，则 $y^{(21)}(0) =$ <Slot />。
+
+<Choices>
++ $-420 \times 2^{19}$
+- $420 \times 2^{19}$
+- $-420 \times 2^{18}$
+- $420 \times 2^{18}$
+</Choices>
+
+9. 一个球形肥皂泡的半径从 $3\,\mathrm{mm}$ 增加到 $3.02\,\mathrm{mm}$，肥皂泡外表面积的增量近似为 <Slot />。
+
+<Choices>
++ $0.48\pi$
+- $0.72\pi$
+- $0.36\pi$
+- $0.52\pi$
+</Choices>
+
+10. 设 $f^{(7)}(x)$ 在邻域 $U(a)$ 连续，$a + h \in \mathring{U}(a)$，有 $f(a + h) = f(a) + hf'(a) + \dots + \dfrac{f^{(5)}(a)}{5!}h^5 + \dfrac{h^6}{6!}f^{(6)}(a + \theta h)$（$0 < \theta < 1$），且 $f^{(7)}(a) \ne 0$，则 $\lim_{h \to 0} \theta =$ <Slot />。
 
 <Choices>
 - $0$
 - $1$
-- $\dfrac{1}{7}$
++ $\dfrac{1}{7}$
 - $\dfrac{1}{6}$
 </Choices>
