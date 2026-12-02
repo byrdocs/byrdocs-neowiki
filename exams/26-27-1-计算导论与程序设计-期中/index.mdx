@@ -6,6 +6,7 @@
 学院:
 - 计算机学院
 - 网络空间安全学院
+答案完成度: 残缺
 ---
 
 ## 一、选择题（每题 2 分，共 20 分）
@@ -202,6 +203,21 @@ int main()
 
 代码长度限制：16KB | 时间限制：400ms | 内存限制：64MB
 
+<Solution>
+
+```c
+int integerConcatenation(int a , int b , int n)
+{
+	int	power;
+	power = 1;
+	while(n--)
+		power = power * 10;
+	return a % power * power + b / power;
+}
+```
+
+</Solution>
+
 ### 6-2 分数加法（100 分）
 
 请设计一个函数，实现简单的分数加法。
@@ -256,6 +272,41 @@ int main()
 
 代码长度限制：16KB | 时间限制：400ms | 内存限制：64MB
 
+<Solution>
+
+```c
+//用于求两个非负整数最大公约数的函数
+long long gcd(long long x , long long y)
+{
+	long long t ;
+
+	while (x % y != 0) //当 x 不能被 y 整除
+	{
+		t = x ;
+		x = y ;
+		y = t % x ; //辗转相除
+	}
+	return y;
+}
+
+void fractionAddition(long long numeratorA , long long denominatorA ,
+			 long long numeratorB , long long denominatorB){
+	long long numerator , denominator , greatestCommonDivisor;
+	//计算两个分母的最大公约数，然后通分相加
+	greatestCommonDivisor = gcd(denominatorA , denominatorB);
+	denominator = denominatorA / greatestCommonDivisor * denominatorB;
+	numerator = numeratorA * (denominatorB / greatestCommonDivisor) +
+			 numeratorB * (denominatorA / greatestCommonDivisor);
+	//重新计算分子分母（约分）
+	greatestCommonDivisor = gcd(numerator , denominator);
+	numerator = numerator / greatestCommonDivisor ;
+	denominator = denominator / greatestCommonDivisor ;
+	printf("%lld/%lld\n" , numerator , denominator);  //输出
+}
+```
+
+</Solution>
+
 ## 三、编程题
 
 ### 7-1 李白买酒（100 分）
@@ -290,6 +341,27 @@ int main()
 
 代码长度限制：16KB | 时间限制：400ms | 内存限制：64MB | 栈限制：8192KB
 
+<Solution>
+
+```c
+#include <stdio.h>
+
+int main(void) {
+	int times , remaining;
+
+	scanf("%d%d" , &remaining , &times);
+
+	while (times--){
+		remaining = (remaining + 1) / 2;
+	}
+	printf("%d\n" , remaining);
+
+	return 0;
+}
+```
+
+</Solution>
+
 ### 7-2 数字长度之和（100 分）
 
 现有若干行整数，请你写一段程序分别计算每一行中所有整数长度之和。
@@ -318,6 +390,43 @@ int main()
 ```
 
 代码长度限制：16KB | 时间限制：400ms | 内存限制：64MB | 栈限制：8192KB
+
+<Solution>
+
+```c
+#include<stdio.h>
+int getLength(int n) ; //求非负整数长度
+int main(){
+	int n , num , sum ;
+	scanf("%d", &n ) ;
+	while ( n-- ){
+		sum = 0 ;
+		scanf("%d", &num ) ;
+		while ( num != -1 ){
+			sum = sum + getLength(num);
+			scanf("%d", &num ) ;
+		}
+		printf("%d\n" , sum ) ;
+	}
+	return 0;
+}
+
+int getLength(int n)  //求非负整数长度
+{
+	int len = 0;
+
+	if (n == 0) len = 1;
+	else{
+		while( n != 0 ){
+			n = n / 10 ;
+			len++;
+		}
+	}
+	return len;
+}
+```
+
+</Solution>
 
 ### 7-3 复杂的密码锁（100 分）
 
@@ -359,6 +468,31 @@ int main()
 ```
 
 代码长度限制：16KB | 时间限制：400ms | 内存限制：64MB | 栈限制：8192KB
+
+<Solution>
+
+```c
+#include <stdio.h>
+int main(){
+	int k, N, ta, tb, tc , a , b , c , x , y , z ,i;
+	scanf("%d%d%d%d%d", &k, &N, &ta, &tb, &tc);
+	for (x = 0; x < 10; x++)
+		for (y = 0; y < 10; y++)
+			for (z = 0; z < 10; z++) {
+				a = x ; b = y ; c = z;
+				for (i = 0; i < N; i++) {
+					a = b;                // 左移：第二位到第一位
+					b = c;                // 第三位到第二位
+					c = (a + k) % 10;     // 新末位 = 当前第一位 + k
+				}
+				if (a == ta && b == tb && c == tc)
+					printf("%d %d %d\n", x, y, z);
+			}
+	return 0;
+}
+```
+
+</Solution>
 
 ## 四、主观题
 
