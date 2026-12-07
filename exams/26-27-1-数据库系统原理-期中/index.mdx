@@ -21,7 +21,7 @@ The database in a Database System for University Sports-Meeting contains six rel
 Regarding these tables, further explanations are as follows.
 
 1. A competition event is identified by its identifier `eid`, and its name `ename`, competition `time` and `location` are also recorded.
-2. A player is identified by the identifier `pid`, and belongs to a department. When a player participates in a competition event, he/she will earns a `ranking` (名次) and the corresponding competition `score` (比赛积分).
+2. A player is identified by the identifier `pid`, and belongs to a department. When a player participates in a competition event, he/she will earn a `ranking` (名次) and the corresponding competition `score` (比赛积分).
 3. A team is identified by the `department` it originates from, and its `leader` (领队) and total score `total_score` (总积分) achieved by the team in the sports meeting are recorded.
    The total score of a team is the sum of the scores earned by the players of the team in all events, and determines the team's overall ranking in the sports-meeting.
 4. A referee is identified by the identifier `rid`, and he/she can officiate a competition event with the identifier `eid`.
@@ -30,9 +30,9 @@ For the following queries, give relational algebra expressions.
 
 1. Identify the names and teams of female players who participate in the "Swimming" event and whose age is over 20.
 2. Query the names of all players from the "AI" team.
-3. Find the name of the players who come from the team "CS" and participate the competition event with the name "Men's 1000-meter" and ranks first.
+3. Find the names of the players who come from the team "CS" and participate in the competition event with the name "Men's 1000-meter" and rank first.
 4. Query the name of the referees who officiated at least one event in the "Swimming Pool" location.
-5. Query the name of the events that the player named "George" who has not participated in.
+5. Query the names of the events that the player named "George" has not participated in.
 
 ## 2. SQL Statements (31 points)
 
@@ -40,10 +40,10 @@ Considering the Database System for University Sports-Meeting in Question 1, for
 
 1. Create the table `player(pid, pname, age, sex, department)`, in which `pid` is the primary key and `department` is the foreign key referencing the table `team`. It is also required that, `pname` is not permitted to be null and `age` must be between 20 and 30. (5 points)
 2. For the female players who participate in the event `'basketball'`, increase their scores by ten percent. (5 points)
-3. Query the id, name and score of the players who participant in `'football'` event. (4 points)
+3. Query the id, name and score of the players who participate in the `'football'` event. (4 points)
 4. Query the average age of players of each event type. Then, list the name and average age of all the events. (5 points)
-5. Among all the teams, query the teams that have more than 10 players in it. List the teams' name and the number of the players belonging to this team. (6 points)
-6. For each team, calculate the total score earned by its female players in all events. Then, list the name and the total scores of all the teams, in descending order based on the total scores. (6 points)
+5. Among all the teams, query the teams that have more than 10 players in them. List the teams' names and the number of the players belonging to this team. (6 points)
+6. For each team, calculate the total score earned by its female players in all events. Then, list the names and the total scores of all the teams, in descending order based on the total scores. (6 points)
 
 ## 3. ER Model (20 points)
 
@@ -73,7 +73,7 @@ The data requirements are summarized as follows:
 - Each product belongs to exactly one category, and each category can contain multiple products.
 - Each shop can list multiple products, and each product is listed by exactly one shop.
 - A user can purchase multiple products, and each product can be purchased by multiple users. The `purchase_date` and `delivery_status` of each purchase are recorded.
-- Each purchase is shipped(运输) via exactly one courier(快递员), and each courier can ship multiple purchases.
+- Each purchase is shipped (运输) via exactly one courier (快递员), and each courier can ship multiple purchases.
 
 1. Draw an E-R diagram for the requirements above. In addition to the ER basics (entity sets, relationship sets, and attributes), please identify the primary key of each entity set, and give the mapping cardinalities on the E-R diagram. (8 Points)
 2. Convert the E-R diagram into relational schemas. Identify the primary key (underlined) of each relation. (8 Points)
