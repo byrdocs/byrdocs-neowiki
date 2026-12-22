@@ -1,92 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 272" width="700" height="272">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 938 448" width="938" height="448">
   <title>第 6 题 N=4 基 2 时间抽取 FFT 流图</title>
-  <rect x="0" y="0" width="700" height="272" fill="#ffffff" />
-  <text x="257.0" y="38.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#000000">第一级 &#x00B7; 2 点 DFT</text>
-  <text x="514.0" y="38.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#000000">第二级 &#x00B7; 4 点 DFT</text>
-  <text x="44.0" y="89.0" font-family="Times New Roman, Georgia, serif" font-size="15.5" text-anchor="start" fill="#000000"><tspan font-style="italic">x</tspan>(0) = 2</text>
-  <line x1="108.0" y1="84.0" x2="196.0" y2="84.0" stroke="#000000" stroke-width="1.6" stroke-linecap="round" />
-<polygon points="192.5,84.0 186.6,81.2 186.6,86.8" fill="#000000" />
-  <text x="44.0" y="139.0" font-family="Times New Roman, Georgia, serif" font-size="15.5" text-anchor="start" fill="#000000"><tspan font-style="italic">x</tspan>(2) = 1</text>
-  <line x1="108.0" y1="134.0" x2="196.0" y2="134.0" stroke="#000000" stroke-width="1.6" stroke-linecap="round" />
-<polygon points="192.5,134.0 186.6,131.2 186.6,136.8" fill="#000000" />
-  <text x="44.0" y="189.0" font-family="Times New Roman, Georgia, serif" font-size="15.5" text-anchor="start" fill="#000000"><tspan font-style="italic">x</tspan>(1) = 2</text>
-  <line x1="108.0" y1="184.0" x2="196.0" y2="184.0" stroke="#000000" stroke-width="1.6" stroke-linecap="round" />
-<polygon points="192.5,184.0 186.6,181.2 186.6,186.8" fill="#000000" />
-  <text x="44.0" y="239.0" font-family="Times New Roman, Georgia, serif" font-size="15.5" text-anchor="start" fill="#000000"><tspan font-style="italic">x</tspan>(3) = 1</text>
-  <line x1="108.0" y1="234.0" x2="196.0" y2="234.0" stroke="#000000" stroke-width="1.6" stroke-linecap="round" />
-<polygon points="192.5,234.0 186.6,231.2 186.6,236.8" fill="#000000" />
-  <text x="130.0" y="124.0" font-family="Times New Roman, Georgia, serif" font-size="13.5" text-anchor="start" fill="#000000"><tspan font-style="italic">W</tspan><tspan dy="4" font-size="9.5">2</tspan><tspan dx="-4.8" dy="-9" font-size="9.5">0</tspan><tspan dx="2" dy="5"> = 1</tspan></text>
-  <text x="130.0" y="224.0" font-family="Times New Roman, Georgia, serif" font-size="13.5" text-anchor="start" fill="#000000"><tspan font-style="italic">W</tspan><tspan dy="4" font-size="9.5">2</tspan><tspan dx="-4.8" dy="-9" font-size="9.5">0</tspan><tspan dx="2" dy="5"> = 1</tspan></text>
-  <line x1="200.0" y1="84.0" x2="310.0" y2="84.0" stroke="#000000" stroke-width="1.6" stroke-linecap="round" />
-<polygon points="306.7,84.0 300.9,81.2 300.9,86.8" fill="#000000" />
-  <line x1="200.0" y1="134.0" x2="310.0" y2="134.0" stroke="#000000" stroke-width="1.6" stroke-linecap="round" />
-<polygon points="306.7,134.0 300.9,131.2 300.9,136.8" fill="#000000" />
-  <line x1="200" y1="134" x2="310.5" y2="86" stroke="#000000" stroke-width="1.5" />
-  <polygon points="310.5,86.0 304.3,85.7 306.5,90.7" fill="#000000" />
-  <line x1="200" y1="84" x2="310.5" y2="132" stroke="#000000" stroke-width="1.5" />
-  <polygon points="310.5,132.0 306.5,127.3 304.3,132.3" fill="#000000" />
-  <text x="289.5" y="110.0" font-family="Times New Roman, Georgia, serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">&#x2212;1</text>
-  <line x1="200.0" y1="184.0" x2="310.0" y2="184.0" stroke="#000000" stroke-width="1.6" stroke-linecap="round" />
-<polygon points="306.7,184.0 300.9,181.2 300.9,186.8" fill="#000000" />
-  <line x1="200.0" y1="234.0" x2="310.0" y2="234.0" stroke="#000000" stroke-width="1.6" stroke-linecap="round" />
-<polygon points="306.7,234.0 300.9,231.2 300.9,236.8" fill="#000000" />
-  <line x1="200" y1="234" x2="310.5" y2="186" stroke="#000000" stroke-width="1.5" />
-  <polygon points="310.5,186.0 304.3,185.7 306.5,190.7" fill="#000000" />
-  <line x1="200" y1="184" x2="310.5" y2="232" stroke="#000000" stroke-width="1.5" />
-  <polygon points="310.5,232.0 306.5,227.3 304.3,232.3" fill="#000000" />
-  <text x="289.5" y="210.0" font-family="Times New Roman, Georgia, serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">&#x2212;1</text>
-  <circle cx="200" cy="84" r="3.2" fill="#000000" />
-  <circle cx="314" cy="84" r="3.2" fill="#000000" />
-  <text x="314.0" y="74.0" font-family="Times New Roman, Georgia, serif" font-size="15.5" font-weight="bold" text-anchor="middle" fill="#000000">3</text>
-  <line x1="314.0" y1="84.0" x2="430.0" y2="84.0" stroke="#000000" stroke-width="1.6" stroke-linecap="round" />
-<polygon points="425.4,84.0 419.5,81.2 419.5,86.8" fill="#000000" />
-  <circle cx="200" cy="134" r="3.2" fill="#000000" />
-  <circle cx="314" cy="134" r="3.2" fill="#000000" />
-  <text x="314.0" y="124.0" font-family="Times New Roman, Georgia, serif" font-size="15.5" font-weight="bold" text-anchor="middle" fill="#000000">1</text>
-  <line x1="314.0" y1="134.0" x2="430.0" y2="134.0" stroke="#000000" stroke-width="1.6" stroke-linecap="round" />
-<polygon points="425.4,134.0 419.5,131.2 419.5,136.8" fill="#000000" />
-  <circle cx="200" cy="184" r="3.2" fill="#000000" />
-  <circle cx="314" cy="184" r="3.2" fill="#000000" />
-  <text x="314.0" y="174.0" font-family="Times New Roman, Georgia, serif" font-size="15.5" font-weight="bold" text-anchor="middle" fill="#000000">3</text>
-  <line x1="314.0" y1="184.0" x2="430.0" y2="184.0" stroke="#000000" stroke-width="1.6" stroke-linecap="round" />
-<polygon points="425.4,184.0 419.5,181.2 419.5,186.8" fill="#000000" />
-  <circle cx="200" cy="234" r="3.2" fill="#000000" />
-  <circle cx="314" cy="234" r="3.2" fill="#000000" />
-  <text x="314.0" y="224.0" font-family="Times New Roman, Georgia, serif" font-size="15.5" font-weight="bold" text-anchor="middle" fill="#000000">1</text>
-  <line x1="314.0" y1="234.0" x2="430.0" y2="234.0" stroke="#000000" stroke-width="1.6" stroke-linecap="round" />
-<polygon points="425.4,234.0 419.5,231.2 419.5,236.8" fill="#000000" />
-  <text x="350.0" y="174.0" font-family="Times New Roman, Georgia, serif" font-size="13.5" text-anchor="start" fill="#000000"><tspan font-style="italic">W</tspan><tspan dy="4" font-size="9.5">4</tspan><tspan dx="-4.8" dy="-9" font-size="9.5">0</tspan><tspan dx="2" dy="5"> = 1</tspan></text>
-  <text x="324.0" y="256.0" font-family="Times New Roman, Georgia, serif" font-size="13.0" text-anchor="start" fill="#000000"><tspan font-style="italic">W</tspan><tspan dy="4" font-size="9.5">4</tspan><tspan dx="-4.8" dy="-9" font-size="9.5">1</tspan><tspan dx="2" dy="5"> = </tspan><tspan font-style="italic">e</tspan><tspan dy="-5" font-size="9.5">&#x2212;<tspan font-style="italic">j&#x03C0;</tspan>/2</tspan><tspan dy="5"> = &#x2212;</tspan><tspan font-style="italic">j</tspan></text>
-  <line x1="434.0" y1="84.0" x2="590.0" y2="84.0" stroke="#000000" stroke-width="1.6" stroke-linecap="round" />
-<polygon points="585.3,84.0 579.0,80.9 579.0,87.1" fill="#000000" />
-  <line x1="434.0" y1="184.0" x2="590.0" y2="184.0" stroke="#000000" stroke-width="1.6" stroke-linecap="round" />
-<polygon points="585.3,184.0 579.0,180.9 579.0,187.1" fill="#000000" />
-  <line x1="434" y1="184" x2="590.5" y2="86" stroke="#000000" stroke-width="1.5" />
-  <polygon points="590.5,86.0 584.0,86.7 587.1,91.5" fill="#000000" />
-  <line x1="434" y1="84" x2="590.5" y2="182" stroke="#000000" stroke-width="1.5" />
-  <polygon points="590.5,182.0 587.1,176.5 584.0,181.3" fill="#000000" />
-  <rect x="555.7" y="161.1" width="18" height="13" fill="#ffffff" />
-  <text x="564.7" y="172.1" font-family="Times New Roman, Georgia, serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">&#x2212;1</text>
-  <line x1="434.0" y1="134.0" x2="590.0" y2="134.0" stroke="#000000" stroke-width="1.6" stroke-linecap="round" />
-<polygon points="585.3,134.0 579.0,130.9 579.0,137.1" fill="#000000" />
-  <line x1="434.0" y1="234.0" x2="590.0" y2="234.0" stroke="#000000" stroke-width="1.6" stroke-linecap="round" />
-<polygon points="585.3,234.0 579.0,230.9 579.0,237.1" fill="#000000" />
-  <line x1="434" y1="234" x2="590.5" y2="136" stroke="#000000" stroke-width="1.5" />
-  <polygon points="590.5,136.0 584.0,136.7 587.1,141.5" fill="#000000" />
-  <line x1="434" y1="134" x2="590.5" y2="232" stroke="#000000" stroke-width="1.5" />
-  <polygon points="590.5,232.0 587.1,226.5 584.0,231.3" fill="#000000" />
-  <rect x="555.7" y="211.1" width="18" height="13" fill="#ffffff" />
-  <text x="564.7" y="222.1" font-family="Times New Roman, Georgia, serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#000000">&#x2212;1</text>
-  <circle cx="434" cy="84" r="3.2" fill="#000000" />
-  <circle cx="594" cy="84" r="3.2" fill="#000000" />
-  <text x="606.0" y="89.0" font-family="Times New Roman, Georgia, serif" font-size="15.5" text-anchor="start" fill="#000000"><tspan font-style="italic">X</tspan>(0) = 6</text>
-  <circle cx="434" cy="134" r="3.2" fill="#000000" />
-  <circle cx="594" cy="134" r="3.2" fill="#000000" />
-  <text x="606.0" y="139.0" font-family="Times New Roman, Georgia, serif" font-size="15.5" text-anchor="start" fill="#000000"><tspan font-style="italic">X</tspan>(1) = 1 &#x2212; <tspan font-style="italic">j</tspan></text>
-  <circle cx="434" cy="184" r="3.2" fill="#000000" />
-  <circle cx="594" cy="184" r="3.2" fill="#000000" />
-  <text x="606.0" y="189.0" font-family="Times New Roman, Georgia, serif" font-size="15.5" text-anchor="start" fill="#000000"><tspan font-style="italic">X</tspan>(2) = 0</text>
-  <circle cx="434" cy="234" r="3.2" fill="#000000" />
-  <circle cx="594" cy="234" r="3.2" fill="#000000" />
-  <text x="606.0" y="239.0" font-family="Times New Roman, Georgia, serif" font-size="15.5" text-anchor="start" fill="#000000"><tspan font-style="italic">X</tspan>(3) = 1 + <tspan font-style="italic">j</tspan></text>
+  <rect x="0" y="0" width="938" height="448" fill="#ffffff" />
+
+  <!-- Three dashed stage boxes -->
+  <rect x="1" y="1" width="246" height="446" fill="none" stroke="#999999" stroke-width="1" stroke-dasharray="4 3" />
+  <rect x="325" y="1" width="248" height="446" fill="none" stroke="#999999" stroke-width="1" stroke-dasharray="4 3" />
+  <rect x="623" y="1" width="314" height="446" fill="none" stroke="#999999" stroke-width="1" stroke-dasharray="4 3" />
+
+  <!-- Left input labels -->
+  <g font-family="Times New Roman, Georgia, serif" font-size="22" fill="#000000" text-anchor="middle">
+    <text x="42" y="72"><tspan font-style="italic">x</tspan>(0)</text>
+    <text x="42" y="172"><tspan font-style="italic">x</tspan>(1)</text>
+    <text x="42" y="294"><tspan font-style="italic">x</tspan>(2)</text>
+    <text x="42" y="393"><tspan font-style="italic">x</tspan>(3)</text>
+  </g>
+
+  <!-- Stage 0: Bit-reversal wiring -->
+  <g stroke="#000000" stroke-width="1.6" stroke-linecap="round" fill="none">
+    <line x1="79" y1="66" x2="345" y2="66" />
+    <polyline points="79,166 215,288 345,288" />
+    <polyline points="79,288 215,166 345,166" />
+    <line x1="79" y1="387" x2="345" y2="387" />
+  </g>
+  <g fill="#000000">
+    <polygon points="355,66 342,61.4 342,70.6" />
+    <polygon points="355,166 342,161.4 342,170.6" />
+    <polygon points="355,288 342,283.4 342,292.6" />
+    <polygon points="355,387 342,382.4 342,391.6" />
+  </g>
+
+  <!-- Input values after bit-reversal -->
+  <g font-family="Times New Roman, Georgia, serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">
+    <text x="230" y="56">2</text>
+    <text x="230" y="156">1</text>
+    <text x="230" y="278">2</text>
+    <text x="230" y="377">1</text>
+  </g>
+
+  <!-- Stage 1: Two 2-point butterflies -->
+  <g stroke="#000000" stroke-width="1.6" stroke-linecap="round">
+    <line x1="355" y1="66" x2="495" y2="66" />
+    <line x1="355" y1="166" x2="495" y2="166" />
+    <line x1="355" y1="66" x2="493" y2="158.3" />
+    <line x1="355" y1="166" x2="493" y2="73.7" />
+
+    <line x1="355" y1="288" x2="495" y2="288" />
+    <line x1="355" y1="387" x2="495" y2="387" />
+    <line x1="355" y1="288" x2="493" y2="379.4" />
+    <line x1="355" y1="387" x2="493" y2="295.6" />
+  </g>
+  <g fill="#000000">
+    <!-- Top butterfly arrowheads -->
+    <polygon points="505,66 492,61.4 492,70.6" />
+    <polygon points="505,166 492,161.4 492,170.6" />
+    <polygon points="503,165 489.4,162.0 495.0,153.6" />
+    <polygon points="503,67 495.0,78.4 489.4,70.0" />
+    <!-- Bottom butterfly arrowheads -->
+    <polygon points="505,288 492,283.4 492,292.6" />
+    <polygon points="505,387 492,382.4 492,391.6" />
+    <polygon points="503,386 489.4,383.0 495.0,374.6" />
+    <polygon points="503,289 495.0,300.4 489.4,292.0" />
+  </g>
+
+  <!-- Stage 1 -1 labels & intermediate node values -->
+  <g font-family="Times New Roman, Georgia, serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">
+    <text x="430" y="159">&#x2212;1</text>
+    <text x="430" y="380">&#x2212;1</text>
+    <text x="535" y="53">3</text>
+    <text x="535" y="153">1</text>
+    <text x="535" y="275">3</text>
+    <text x="535" y="374">1</text>
+  </g>
+
+  <!-- Stage 2: 4-point butterfly -->
+  <g stroke="#000000" stroke-width="1.6" stroke-linecap="round">
+    <line x1="505" y1="66" x2="845" y2="66" />
+    <line x1="505" y1="166" x2="845" y2="166" />
+    <line x1="505" y1="288" x2="845" y2="288" />
+    <line x1="505" y1="387" x2="845" y2="387" />
+
+    <!-- Upper-pair butterfly (Row 0 <-> Row 2) -->
+    <line x1="655" y1="66" x2="789.5" y2="275.9" />
+    <line x1="676" y1="288" x2="784.5" y2="78.6" />
+
+    <!-- Lower-pair butterfly (Row 1 <-> Row 3) -->
+    <line x1="665" y1="166" x2="804.4" y2="375.1" />
+    <line x1="676" y1="387" x2="780.7" y2="178.6" />
+  </g>
+  <g fill="#000000">
+    <!-- Horizontal output arrowheads -->
+    <polygon points="855,66 842,61.4 842,70.6" />
+    <polygon points="855,166 842,161.4 842,170.6" />
+    <polygon points="855,288 842,283.4 842,292.6" />
+    <polygon points="855,387 842,382.4 842,391.6" />
+
+    <!-- Diagonal arrowheads -->
+    <polygon points="796,286 784.8,277.8 793.2,272.4" />
+    <polygon points="790,68 788.4,81.8 779.6,77.2" />
+    <polygon points="811,385 799.6,377.0 808.0,371.4" />
+    <polygon points="786,168 784.7,181.8 775.7,177.4" />
+  </g>
+
+  <!-- Stage 2 twiddle factor & -1 labels -->
+  <g font-family="Times New Roman, Georgia, serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">
+    <text x="651" y="374">&#x2212;j</text>
+    <text x="763" y="281">&#x2212;1</text>
+    <text x="738" y="380">&#x2212;1</text>
+  </g>
+
+  <!-- Right output values -->
+  <g font-family="Times New Roman, Georgia, serif" font-size="22" font-weight="bold" fill="#000000" text-anchor="start">
+    <text x="879" y="73">6</text>
+    <text x="875" y="173">1&#x2212;j</text>
+    <text x="879" y="295">0</text>
+    <text x="875" y="394">1+j</text>
+  </g>
 </svg>
