@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="739" height="309" viewBox="30 15 1760 735" role="img">
+<title>综合题第 4 题电路图</title>
+<desc>三个下降沿触发的 JK 触发器 FF0、FF1、FF2 共用 CP。FF0 的 1J 接 Q2 非、1K 接 Q2；FF1 的 1J 接 Q0、1K 接 Q0 非；FF2 的 1J 接 Q1、1K 接 Q1 非。与门输入为 Q1 非和 Q2，输出为 Y。</desc>
+<rect x="30" y="15" width="1760" height="735" fill="#fff"/>
+<polyline points="1383,525 1405,525 1405,190 150,190 150,350 268,350" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<polyline points="1355,350 1500,350" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<polyline points="1550,140 1500,140 1500,650 213,650 213,525 268,525" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<polyline points="943,525 1130,525" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<polyline points="1020,525 1020,75 1550,75" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<polyline points="480,350 700,350" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<polyline points="508,525 700,525" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<polyline points="915,350 1130,350" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<polyline points="85,725 1095,725 1095,440 1102,440" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<polyline points="172,725 172,440 240,440" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<polyline points="655,725 655,440 672,440" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<circle cx="75" cy="725" r="10" fill="#fff" stroke="#111" stroke-width="4"/>
+<circle cx="172" cy="725" r="10" fill="#111"/>
+<circle cx="655" cy="725" r="10" fill="#111"/>
+<circle cx="1020" cy="525" r="10" fill="#111"/>
+<circle cx="1500" cy="350" r="10" fill="#111"/>
+<rect x="268" y="300" width="212" height="280" fill="none" stroke="#111" stroke-width="4"/>
+<polyline points="268,416 302,440 268,464" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<circle cx="254" cy="440" r="13" fill="#fff" stroke="#111" stroke-width="4"/>
+<circle cx="494" cy="525" r="13" fill="#fff" stroke="#111" stroke-width="4"/>
+<text x="278.0" y="365.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111">1J</text>
+<text x="310.0" y="455.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111">C1</text>
+<text x="278.0" y="540.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111">1K</text>
+<text x="340.6" y="270.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111">FF</text><text x="391.8" y="280.3" font-size="31.28" font-family="Times New Roman, Times, serif" fill="#111">0</text>
+<rect x="700" y="300" width="215" height="280" fill="none" stroke="#111" stroke-width="4"/>
+<polyline points="700,416 734,440 700,464" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<circle cx="686" cy="440" r="13" fill="#fff" stroke="#111" stroke-width="4"/>
+<circle cx="929" cy="525" r="13" fill="#fff" stroke="#111" stroke-width="4"/>
+<text x="710.0" y="365.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111">1J</text>
+<text x="742.0" y="455.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111">C1</text>
+<text x="710.0" y="540.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111">1K</text>
+<text x="774.1" y="270.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111">FF</text><text x="825.3" y="280.3" font-size="31.28" font-family="Times New Roman, Times, serif" fill="#111">1</text>
+<rect x="1130" y="300" width="225" height="280" fill="none" stroke="#111" stroke-width="4"/>
+<polyline points="1130,416 1164,440 1130,464" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<circle cx="1116" cy="440" r="13" fill="#fff" stroke="#111" stroke-width="4"/>
+<circle cx="1369" cy="525" r="13" fill="#fff" stroke="#111" stroke-width="4"/>
+<text x="1140.0" y="365.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111">1J</text>
+<text x="1172.0" y="455.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111">C1</text>
+<text x="1140.0" y="540.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111">1K</text>
+<text x="1209.1" y="270.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111">FF</text><text x="1260.3" y="280.3" font-size="31.28" font-family="Times New Roman, Times, serif" fill="#111">2</text>
+<text x="550.6" y="333.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">Q</text><text x="583.8" y="343.3" font-size="31.28" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">0</text>
+<text x="550.6" y="597.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">Q</text><text x="583.8" y="607.3" font-size="31.28" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">0</text><line x1="554.3" y1="562.2" x2="583.8" y2="562.2" stroke="#111" stroke-width="3.2"/>
+<text x="943.6" y="333.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">Q</text><text x="976.8" y="343.3" font-size="31.28" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">1</text>
+<text x="943.6" y="597.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">Q</text><text x="976.8" y="607.3" font-size="31.28" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">1</text><line x1="947.3" y1="562.2" x2="976.8" y2="562.2" stroke="#111" stroke-width="3.2"/>
+<text x="1427.6" y="333.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">Q</text><text x="1460.8" y="343.3" font-size="31.28" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">2</text>
+<text x="1427.6" y="597.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">Q</text><text x="1460.8" y="607.3" font-size="31.28" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">2</text><line x1="1431.3" y1="562.2" x2="1460.8" y2="562.2" stroke="#111" stroke-width="3.2"/>
+<rect x="1550" y="35" width="82" height="145" fill="none" stroke="#111" stroke-width="4"/>
+<text x="1573.1" y="122.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111">&amp;</text>
+<polyline points="1632,107 1680,107" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<circle cx="1690" cy="107" r="10" fill="#fff" stroke="#111" stroke-width="4"/>
+<text x="1722.2" y="122.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">Y</text>
+<text x="62.6" y="685.2" font-size="46" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">CP</text>
+</svg>

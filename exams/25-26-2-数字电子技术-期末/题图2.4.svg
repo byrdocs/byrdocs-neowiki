@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="482" height="230" viewBox="40 20 1720 820" role="img">
+<title>选择题第 4 题电路图</title>
+<desc>D 触发器，CP 接时钟端 C。虚线框有两个输入，一个是 T，另一个来自输出 Q 非，虚线框的输出接 D 端。</desc>
+<rect x="40" y="20" width="1720" height="820" fill="#fff"/>
+<polyline points="1475,370 1475,60 335,60 335,603 515,603" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="miter"/>
+<circle cx="1475" cy="370" r="17" fill="#111"/>
+<rect x="955" y="170" width="415" height="625" fill="none" stroke="#111" stroke-width="9"/>
+<polyline points="650,385 955,385" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="miter"/>
+<polyline points="955,353 1019,385 955,417" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="miter"/>
+<circle cx="1393" cy="370" r="22" fill="#fff" stroke="#111" stroke-width="9"/>
+<polyline points="1415,370 1565,370" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="miter"/>
+<polyline points="1370,668 1545,668" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="miter"/>
+<rect x="515" y="535" width="185" height="285" fill="none" stroke="#111" stroke-width="9" stroke-dasharray="44 24"/>
+<polyline points="235,733 515,733" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="miter"/>
+<polyline points="700,683 955,683" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="miter"/>
+<text x="517.3" y="412.7" font-size="84" font-family="Times New Roman, Times, serif" fill="#111">CP</text>
+<text x="1035.0" y="412.7" font-size="84" font-family="Times New Roman, Times, serif" fill="#111">C</text>
+<text x="1000.0" y="710.7" font-size="84" font-family="Times New Roman, Times, serif" fill="#111">D</text>
+<text x="84.3" y="760.7" font-size="84" font-family="Times New Roman, Times, serif" fill="#111">T</text>
+<text x="1629.7" y="397.7" font-size="84" font-family="Times New Roman, Times, serif" fill="#111">Q</text><line x1="1629.7" y1="333.9" x2="1690.3" y2="333.9" stroke="#111" stroke-width="5.9"/>
+<text x="1629.7" y="695.7" font-size="84" font-family="Times New Roman, Times, serif" fill="#111">Q</text>
+</svg>
