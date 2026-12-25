@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="712" height="244" viewBox="10 15 1780 610" role="img">
+<title>第三大题第 3 题电路图和时钟波形</title>
+<desc>JK 触发器，CP 接时钟端 C1（无圆圈），1J 接带圆圈的输出端，1K 接输出 Q。右侧为时钟 C 的 5 个脉冲和待画的 Q，Q 的起始电平已画出。</desc>
+<rect x="10" y="15" width="1780" height="610" fill="#fff"/>
+<rect x="237" y="112" width="283" height="408" fill="none" stroke="#111" stroke-width="9"/>
+<polyline points="237,207 158,207 158,38 634,38 634,432" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<polyline points="237,438 158,438 158,600 580,600 580,190" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<polyline points="520,190 697,190" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<circle cx="539" cy="432" r="16" fill="#fff" stroke="#111" stroke-width="4"/>
+<polyline points="555,432 697,432" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<polyline points="155,312 237,312" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<polyline points="237,290 287,312 237,334" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="miter"/>
+<text x="58.3" y="331.8" font-size="60" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">CP</text>
+<text x="300.0" y="331.8" font-size="60" font-family="Times New Roman, Times, serif" fill="#111">C1</text>
+<text x="252.0" y="219.8" font-size="60" font-family="Times New Roman, Times, serif" fill="#111">1J</text>
+<text x="252.0" y="459.8" font-size="60" font-family="Times New Roman, Times, serif" fill="#111">1K</text>
+<text x="728.3" y="209.8" font-size="60" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">Q</text>
+<polyline points="985,240 1057,240 1057,105 1126,105 1126,240 1196,240 1196,105 1265,105 1265,240 1335,240 1335,105 1404,105 1404,240 1474,240 1474,105 1543,105 1543,240 1624,240 1624,105 1693,105 1693,240 1762,240" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="miter"/>
+<text x="897.0" y="244.8" font-size="60" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">C</text>
+<text x="890.3" y="519.8" font-size="60" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">Q</text>
+<polyline points="967,520 1045,520" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="miter"/>
+</svg>

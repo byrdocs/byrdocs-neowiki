@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="348" height="447" viewBox="30 15 1290 1655" role="img">
+<title>综合题第 1 题 74LS154 引脚图</title>
+<desc>74LS154 逻辑符号。左侧为低电平有效的使能端 SA、SB 和地址输入 A3 至 A0，右侧为低电平有效的输出 Y0 至 Y15。</desc>
+<rect x="30" y="15" width="1290" height="1655" fill="#fff"/>
+<rect x="262" y="42" width="610" height="1603" fill="none" stroke="#111" stroke-width="9"/>
+<g transform="rotate(-90 570 840)"><text x="434.3" y="864.4" font-size="74" font-family="Times New Roman, Times, serif" fill="#111">74LS154</text></g>
+<polyline points="55,182 212,182" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<circle cx="235" cy="182" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<text x="104.8" y="148.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">S</text><text x="137.8" y="148.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">′</text><text x="137.8" y="163.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">A</text>
+<text x="290.0" y="203.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">S</text><text x="326.7" y="218.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">A</text>
+<polyline points="55,413 212,413" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<circle cx="235" cy="413" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<text x="104.8" y="379.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">S</text><text x="137.8" y="379.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">′</text><text x="137.8" y="394.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">B</text>
+<text x="290.0" y="434.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">S</text><text x="326.7" y="449.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">B</text>
+<polyline points="55,797 262,797" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="290.0" y="818.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">A</text><text x="337.7" y="833.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">3</text>
+<polyline points="55,1033 262,1033" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="290.0" y="1054.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">A</text><text x="337.7" y="1069.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">2</text>
+<polyline points="55,1270 262,1270" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="290.0" y="1291.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">A</text><text x="337.7" y="1306.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">1</text>
+<polyline points="55,1507 262,1507" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="290.0" y="1528.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">A</text><text x="337.7" y="1543.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">0</text>
+<text x="781.9" y="129.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">Y</text><text x="829.6" y="144.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">0</text>
+<circle cx="897" cy="108" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<polyline points="918,108 1115,108" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="781.9" y="227.3" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">Y</text><text x="829.6" y="241.8" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">1</text>
+<circle cx="897" cy="205.5" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<polyline points="918,205.5 1115,205.5" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="781.9" y="324.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">Y</text><text x="829.6" y="339.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">2</text>
+<circle cx="897" cy="303" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<polyline points="918,303 1115,303" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="781.9" y="422.3" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">Y</text><text x="829.6" y="436.8" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">3</text>
+<circle cx="897" cy="400.5" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<polyline points="918,400.5 1115,400.5" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="781.9" y="519.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">Y</text><text x="829.6" y="534.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">4</text>
+<circle cx="897" cy="498" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<polyline points="918,498 1115,498" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="781.9" y="617.3" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">Y</text><text x="829.6" y="631.8" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">5</text>
+<circle cx="897" cy="595.5" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<polyline points="918,595.5 1115,595.5" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="781.9" y="714.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">Y</text><text x="829.6" y="729.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">6</text>
+<circle cx="897" cy="693" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<polyline points="918,693 1115,693" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="781.9" y="812.3" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">Y</text><text x="829.6" y="826.8" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">7</text>
+<circle cx="897" cy="790.5" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<polyline points="918,790.5 1115,790.5" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="781.9" y="909.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">Y</text><text x="829.6" y="924.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">8</text>
+<circle cx="897" cy="888" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<polyline points="918,888 1115,888" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="781.9" y="1007.3" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">Y</text><text x="829.6" y="1021.8" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">9</text>
+<circle cx="897" cy="985.5" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<polyline points="918,985.5 1115,985.5" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="759.5" y="1104.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">Y</text><text x="807.1" y="1119.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">10</text>
+<circle cx="897" cy="1083" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<polyline points="918,1083 1115,1083" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="759.5" y="1202.3" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">Y</text><text x="807.1" y="1216.8" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">11</text>
+<circle cx="897" cy="1180.5" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<polyline points="918,1180.5 1115,1180.5" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="759.5" y="1299.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">Y</text><text x="807.1" y="1314.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">12</text>
+<circle cx="897" cy="1278" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<polyline points="918,1278 1115,1278" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="759.5" y="1397.3" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">Y</text><text x="807.1" y="1411.8" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">13</text>
+<circle cx="897" cy="1375.5" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<polyline points="918,1375.5 1115,1375.5" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="759.5" y="1494.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">Y</text><text x="807.1" y="1509.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">14</text>
+<circle cx="897" cy="1473" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<polyline points="918,1473 1115,1473" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="759.5" y="1592.3" font-size="66" font-family="Times New Roman, Times, serif" fill="#111">Y</text><text x="807.1" y="1606.8" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111">15</text>
+<circle cx="897" cy="1570.5" r="21" fill="#fff" stroke="#111" stroke-width="6"/>
+<polyline points="918,1570.5 1115,1570.5" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="miter"/>
+<text x="1160.4" y="129.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">Y</text><text x="1197.1" y="129.8" font-size="66" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">′</text><text x="1197.1" y="144.3" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">0</text>
+<text x="1159.2" y="1592.3" font-size="66" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">Y</text><text x="1195.9" y="1592.3" font-size="66" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">′</text><text x="1195.9" y="1606.8" font-size="44.88" font-family="Times New Roman, Times, serif" fill="#111" font-style="italic">15</text>
+</svg>
