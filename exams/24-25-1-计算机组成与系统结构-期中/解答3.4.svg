@@ -24,6 +24,12 @@
   </g>
 
   <!-- Chip Labels -->
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="13" fill="#000000" text-anchor="middle">
+    <text x="207" y="15">存储体 3</text>
+    <text x="317" y="15">存储体 2</text>
+    <text x="427" y="15">存储体 1</text>
+    <text x="537" y="15">存储体 0</text>
+  </g>
   <g font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="14" fill="#000000" text-anchor="middle">
     <text x="207" y="74">64×4</text>
     <text x="207" y="138">64×4</text>
