@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 220" width="660" height="220">
+  <rect width="660" height="220" fill="#ffffff" />
+
+  <!-- Register boxes (left to right: a3, a2, a1, a0) -->
+  <g stroke="#000000" stroke-width="2" fill="#ffffff">
+    <rect x="100" y="96" width="100" height="62" rx="4" />
+    <rect x="200" y="96" width="100" height="62" rx="4" />
+    <rect x="300" y="96" width="100" height="62" rx="4" />
+    <rect x="400" y="96" width="100" height="62" rx="4" />
+  </g>
+
+  <!-- Register labels -->
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif" fill="#000000" text-anchor="middle">
+    <text x="150" y="122" font-size="16" font-weight="bold">a₃</text>
+    <text x="150" y="145" font-size="13">(kᵢ₋₁)</text>
+
+    <text x="250" y="122" font-size="16" font-weight="bold">a₂</text>
+    <text x="250" y="145" font-size="13">(kᵢ₋₂)</text>
+
+    <text x="350" y="122" font-size="16" font-weight="bold">a₁</text>
+    <text x="350" y="145" font-size="13">(kᵢ₋₃)</text>
+
+    <text x="450" y="122" font-size="16" font-weight="bold">a₀</text>
+    <text x="450" y="145" font-size="13">(kᵢ₋₄)</text>
+  </g>
+
+  <!-- Initial state labels below boxes -->
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="14" fill="#000000" text-anchor="middle">
+    <text x="150" y="184">初态 0</text>
+    <text x="250" y="184">初态 1</text>
+    <text x="350" y="184">初态 0</text>
+    <text x="450" y="184">初态 1</text>
+  </g>
+
+  <!-- Output line & arrowhead -->
+  <line x1="500" y1="127" x2="575" y2="127" stroke="#000000" stroke-width="2" />
+  <polygon points="585,127 573,121 573,133" fill="#000000" />
+  <text x="620" y="132" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15" fill="#000000" text-anchor="middle">输出</text>
+
+  <!-- XOR gate at (250, 44) -->
+  <circle cx="250" cy="44" r="16" fill="#ffffff" stroke="#000000" stroke-width="2" />
+  <line x1="240" y1="44" x2="260" y2="44" stroke="#000000" stroke-width="2" />
+  <line x1="250" y1="34" x2="250" y2="54" stroke="#000000" stroke-width="2" />
+
+  <!-- Tap from a2 (x=250) up to XOR -->
+  <line x1="250" y1="96" x2="250" y2="68" stroke="#000000" stroke-width="2" />
+  <polygon points="250,60 244,72 256,72" fill="#000000" />
+
+  <!-- Tap from a0 (x=450) up and left to XOR -->
+  <polyline points="450,96 450,44 274,44" fill="none" stroke="#000000" stroke-width="2" />
+  <polygon points="266,44 278,38 278,50" fill="#000000" />
+
+  <!-- Feedback from XOR left and down into a3 -->
+  <polyline points="234,44 48,44 48,127 90,127" fill="none" stroke="#000000" stroke-width="2" />
+  <polygon points="100,127 88,121 88,133" fill="#000000" />
+  <text x="140" y="30" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="14" fill="#000000" text-anchor="middle">kᵢ = kᵢ₋₂ ⊕ kᵢ₋₄</text>
+</svg>
