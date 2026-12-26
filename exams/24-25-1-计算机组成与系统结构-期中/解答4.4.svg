@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410">
+  <rect width="760" height="410" fill="#ffffff" />
+
+  <!-- Memory Module Dashed Box -->
+  <rect x="130" y="20" width="570" height="165" fill="#ffffff" stroke="#000000" stroke-width="1.8" stroke-dasharray="6,4" rx="4" />
+
+  <!-- 4 Interleaved Memory Banks (Body 3..0) -->
+  <g stroke="#000000" stroke-width="1.5">
+    <rect x="165" y="34" width="84" height="136" fill="none" stroke-dasharray="3,2" />
+    <rect x="173" y="42" width="68" height="54" fill="#ffffff" />
+    <rect x="173" y="106" width="68" height="54" fill="#ffffff" />
+
+    <rect x="275" y="34" width="84" height="136" fill="none" stroke-dasharray="3,2" />
+    <rect x="283" y="42" width="68" height="54" fill="#ffffff" />
+    <rect x="283" y="106" width="68" height="54" fill="#ffffff" />
+
+    <rect x="385" y="34" width="84" height="136" fill="none" stroke-dasharray="3,2" />
+    <rect x="393" y="42" width="68" height="54" fill="#ffffff" />
+    <rect x="393" y="106" width="68" height="54" fill="#ffffff" />
+
+    <rect x="495" y="34" width="84" height="136" fill="none" stroke-dasharray="3,2" />
+    <rect x="503" y="42" width="68" height="54" fill="#ffffff" />
+    <rect x="503" y="106" width="68" height="54" fill="#ffffff" />
+  </g>
+
+  <!-- Chip Labels -->
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="13" fill="#000000" text-anchor="middle">
+    <text x="207" y="15">存储体 3</text>
+    <text x="317" y="15">存储体 2</text>
+    <text x="427" y="15">存储体 1</text>
+    <text x="537" y="15">存储体 0</text>
+  </g>
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="14" fill="#000000" text-anchor="middle">
+    <text x="207" y="74">64×4</text>
+    <text x="207" y="138">64×4</text>
+    <text x="317" y="74">64×4</text>
+    <text x="317" y="138">64×4</text>
+    <text x="427" y="74">64×4</text>
+    <text x="427" y="138">64×4</text>
+    <text x="537" y="74">64×4</text>
+    <text x="537" y="138">64×4</text>
+  </g>
+
+  <!-- 2-4 Decoder Box -->
+  <rect x="155" y="232" width="435" height="48" fill="#ffffff" stroke="#000000" stroke-width="2" rx="3" />
+  <text x="372" y="269" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#000000" text-anchor="middle">2-4 译码器</text>
+
+  <!-- Decoder output pin numbers -->
+  <g font-family="Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle">
+    <text x="207" y="248">3</text>
+    <text x="317" y="248">2</text>
+    <text x="427" y="248">1</text>
+    <text x="537" y="248">0</text>
+  </g>
+
+  <!-- Decoder outputs (3,2,1,0) up to 4 banks -->
+  <g stroke="#000000" stroke-width="1.8">
+    <line x1="207" y1="232" x2="207" y2="176" />
+    <line x1="317" y1="232" x2="317" y2="176" />
+    <line x1="427" y1="232" x2="427" y2="176" />
+    <line x1="537" y1="232" x2="537" y2="176" />
+  </g>
+  <g fill="#000000">
+    <polygon points="207,170 202,179 212,179" />
+    <polygon points="317,170 312,179 322,179" />
+    <polygon points="427,170 422,179 432,179" />
+    <polygon points="537,170 532,179 542,179" />
+  </g>
+
+  <!-- CPU Box -->
+  <rect x="115" y="332" width="585" height="58" fill="#ffffff" stroke="#000000" stroke-width="2" rx="3" />
+  <text x="407" y="367" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="middle">CPU</text>
+
+  <!-- A15..A8 (all 0 enable) from CPU to Decoder -->
+  <g stroke="#000000" stroke-width="1.6">
+    <line x1="195" y1="332" x2="195" y2="288" />
+    <line x1="275" y1="332" x2="275" y2="288" />
+  </g>
+  <g fill="#000000">
+    <polygon points="195,281 190,290 200,290" />
+    <polygon points="275,281 270,290 280,290" />
+  </g>
+  <text x="235" y="311" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="13" fill="#000000" text-anchor="middle">A15 … A8</text>
+  <text x="235" y="326" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="11" fill="#000000" text-anchor="middle">（全 0 使能）</text>
+
+  <!-- A1, A0 (low-order interleaving bank select) from CPU to 2-4 Decoder -->
+  <g stroke="#000000" stroke-width="1.6">
+    <line x1="380" y1="332" x2="380" y2="288" />
+    <line x1="440" y1="332" x2="440" y2="288" />
+  </g>
+  <g fill="#000000">
+    <polygon points="380,281 375,290 385,290" />
+    <polygon points="440,281 435,290 445,290" />
+  </g>
+  <g font-family="Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle">
+    <text x="396" y="313">A1</text>
+    <text x="456" y="313">A0</text>
+  </g>
+
+  <!-- A7..A2 (in-chip address) from CPU directly to Memory Module -->
+  <g stroke="#000000" stroke-width="1.6">
+    <line x1="612" y1="332" x2="612" y2="192" />
+    <line x1="678" y1="332" x2="678" y2="192" />
+  </g>
+  <g fill="#000000">
+    <polygon points="612,185 607,194 617,194" />
+    <polygon points="678,185 673,194 683,194" />
+  </g>
+  <text x="645" y="268" font-family="Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle">A7 … A2</text>
+  <text x="645" y="284" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="11" fill="#000000" text-anchor="middle">（体内地址）</text>
+
+  <!-- Data Bus D0..D7 -->
+  <g stroke="#000000" stroke-width="1.6" fill="none">
+    <polyline points="115,347 52,347 52,70 130,70" />
+    <polyline points="115,375 34,375 34,134 130,134" />
+  </g>
+  <g font-family="Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle">
+    <text x="86" y="65">D0..D3</text>
+    <text x="86" y="129">D4..D7</text>
+    <text x="86" y="342">D0</text>
+    <text x="86" y="361">⋮</text>
+    <text x="86" y="372">D7</text>
+  </g>
+</svg>
